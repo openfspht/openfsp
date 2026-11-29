@@ -43,7 +43,7 @@
     "check": "tsc --noEmit && eslint && prettier --check ."
   },
   "devDependencies": {
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.4.5",
     "typescript": "~6.0.2",
     "@eslint/js": "^10",
     "eslint": "^10",
