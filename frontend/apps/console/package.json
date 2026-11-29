@@ -13,7 +13,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@tanstack/react-query": "^5.107.1",
+    "@tanstack/react-query": "^5.108.2",
     "@workspace/design-system": "workspace:*",
     "@workspace/http": "workspace:*",
     "@workspace/monitoring": "workspace:*",
