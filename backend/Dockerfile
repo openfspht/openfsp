@@ -4,7 +4,7 @@ FROM scratch AS sdk
 
 FROM scratch AS frontend
 
-FROM --platform=$BUILDPLATFORM oven/bun:1.4.4 AS ui
+FROM --platform=$BUILDPLATFORM oven/bun:1.4.5 AS ui
 
 WORKDIR /src
 
