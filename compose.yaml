@@ -90,7 +90,7 @@ services:
 
   traefik:
     profiles: [demo]
-    image: traefik:v3.7.19
+    image: traefik:v3.8.0
     command:
       - --entrypoints.web.address=:80
       - --providers.file.filename=/etc/traefik/dynamic.yaml
